@@ -42,3 +42,5 @@ build/
 # Archivos generados
 target/
 .gradle/
+*.bak
+*.bak-*
